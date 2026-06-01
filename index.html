@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroGiro - O Jogo do Agro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>🌱 AgroGiro</h1>
+            <p>Produza com inteligência, proteja a natureza!</p>
+        </header>
+
+        <section class="status-panel">
+            <div class="status-item">
+                <span>🌾 Produtividade:</span>
+                <div class="bar-container">
+                    <div id="prod-bar" class="bar prod" style="width: 50%;"></div>
+                </div>
+                <span id="prod-val">50%</span>
+            </div>
+            <div class="status-item">
+                <span>⚠️ Impacto Ambiental:</span>
+                <div class="bar-container">
+                    <div id="env-bar" class="bar env" style="width: 20%;"></div>
+                </div>
+                <span id="env-val">20%</span>
+            </div>
+            <div class="status-item text-status">
+                <span>📅 Rodada: <strong id="round-val">1/4</strong></span>
+            </div>
+        </section>
+
+        <main class="game-screen">
+            <div id="event-card">
+                <h2 id="event-title">Carregando desafio...</h2>
+                <p id="event-desc">Prepare suas estratégias para a próxima estação.</p>
+            </div>
+
+            <div class="choices-container" id="choices">
+                </div>
+        </main>
+
+        <footer>
+            <p>Dica: Práticas sustentáveis como rotação de culturas e bioinsumos mantêm o solo vivo por mais tempo.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

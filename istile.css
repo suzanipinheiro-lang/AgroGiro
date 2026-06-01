@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #eef5ed;
+    color: #2c3e50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    background: #ffffff;
+    max-width: 600px;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(46, 125, 50, 0.15);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+header h1 {
+    color: #2e7d32;
+    font-size: 2rem;
+    text-align: center;
+}
+
+header p {
+    text-align: center;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+/* Painel de Status */
+.status-panel {
+    background: #f9fbf9;
+    border: 1px solid #e0ebd4;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.status-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.bar-container {
+    flex-grow: 1;
+    background-color: #e0e0e0;
+    height: 18px;
+    border-radius: 9px;
+    overflow: hidden;
+    margin: 0 10px;
+}
+
+.bar {
+    height: 100%;
+    transition: width 0.5s ease;
+}
+
+.bar.prod { background-color: #4caf50; }
+.bar.env { background-color: #e53935; }
+
+.text-status {
+    justify-content: center;
+    border-top: 1px inset #e0ebd4;
+    padding-top: 8px;
+}
+
+/* Cartão do Evento */
+#event-card {
+    background: #f1f8e9;
+    border-left: 5px solid #8bc34a;
+    padding: 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    min-height: 120px;
+}
+
+#event-title {
+    color: #33691e;
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+}
+
+#event-desc {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Botões */
+.choices-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-choice {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    text-align: left;
+}
+
+.btn-choice:hover {
+    background-color: #1b5e20;
+    transform: translateY(-2px);
+}
+
+.btn-choice:active {
+    transform: translateY(0);
+}
+
+footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #95a5a6;
+    border-top: 1px solid #ecf0f1;
+    padding-top: 10px;
+}
